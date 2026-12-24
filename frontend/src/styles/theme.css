@@ -1,0 +1,87 @@
+/* ---------- Design tokens (light theme) ---------- */
+:root {
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+  --bg: #f4f6fb;
+  --bg-elevated: #ffffff;
+  --card: #ffffff;
+  --card-hover: #fbfcfe;
+  --border: #e6eaf2;
+  --border-strong: #d6dcea;
+
+  --text: #0f172a;
+  --text-secondary: #475569;
+  --muted: #64748b;
+  --faint: #94a3b8;
+
+  --primary: #2563eb;
+  --primary-strong: #1d4ed8;
+  --primary-soft: rgba(37, 99, 235, 0.1);
+  --accent: #10b981;
+  --accent-soft: rgba(16, 185, 129, 0.12);
+
+  --success: #10b981;
+  --success-soft: rgba(16, 185, 129, 0.12);
+  --warning: #f59e0b;
+  --warning-soft: rgba(245, 158, 11, 0.14);
+  --danger: #ef4444;
+  --danger-soft: rgba(239, 68, 68, 0.12);
+  --info-soft: rgba(37, 99, 235, 0.1);
+
+  --sidebar-bg: #0b1533;
+  --sidebar-bg-2: #0e1a3c;
+  --sidebar-text: #9fb0d4;
+  --sidebar-text-active: #ffffff;
+  --sidebar-active-bg: rgba(59, 130, 246, 0.16);
+  --sidebar-border: rgba(148, 163, 184, 0.14);
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 4px 14px rgba(15, 23, 42, 0.07);
+  --shadow-lg: 0 18px 45px rgba(15, 23, 42, 0.14);
+
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+
+  --chart-grid: rgba(100, 116, 139, 0.14);
+}
+
+/* ---------- Dark theme ---------- */
+[data-theme='dark'] {
+  --bg: #0a0f1e;
+  --bg-elevated: #0f1730;
+  --card: #111a32;
+  --card-hover: #15203f;
+  --border: #1e2a4a;
+  --border-strong: #2a3960;
+
+  --text: #e8edf9;
+  --text-secondary: #b4c1dc;
+  --muted: #93a3c4;
+  --faint: #6d7d9f;
+
+  --primary: #3b82f6;
+  --primary-strong: #60a5fa;
+  --primary-soft: rgba(59, 130, 246, 0.16);
+
+  --success: #34d399;
+  --success-soft: rgba(52, 211, 153, 0.14);
+  --warning: #fbbf24;
+  --warning-soft: rgba(251, 191, 36, 0.14);
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.14);
+
+  --sidebar-bg: #080d1c;
+  --sidebar-bg-2: #0b1330;
+  --sidebar-text: #8fa1c7;
+  --sidebar-text-active: #ffffff;
+  --sidebar-active-bg: rgba(59, 130, 246, 0.2);
+  --sidebar-border: rgba(148, 163, 184, 0.12);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 22px 50px rgba(0, 0, 0, 0.55);
+
+  --chart-grid: rgba(148, 163, 184, 0.12);
+}
